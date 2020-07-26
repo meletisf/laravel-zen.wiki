@@ -29,3 +29,5 @@ class AppKeyExists extends ZenCheckAbstract implements DiagnosticInterface
     }
 }
 ```
+
+If you create a diagnostic that you would like to share, do not hesitate to make a pull request :) 
