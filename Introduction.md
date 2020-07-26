@@ -1,3 +1,0 @@
-Laravel Zen is a simple package that runs a series of health diagnostics in order to determine if a node should be a member in a pool.
-
-More specifically, Layer 7 load balancers utilize a health check function to determine if a new node is ready to serve your users. They do that by making a `GET` request to a predefined route. If that route returns `http status 500` then the load balancer will isolate the specific node. On the other hand, if the route responds with `http status 200`, that means that the node is healthy and can serve clients.  
